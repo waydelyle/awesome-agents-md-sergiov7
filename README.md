@@ -45,6 +45,7 @@ AGENTS.md is a file that tells AI coding agents how to work in your repository. 
 
 ## Tools
 
+- [andrej-karpathy-skills](https://github.com/swarmclawai/andrej-karpathy-skills) - Install Karpathy-style agent instructions across AGENTS.md, Claude, Codex, Cursor, Gemini, and more
 - [Claude Code](https://claude.ai/code) - Anthropic's official CLI
 - [Cursor](https://cursor.sh/) - AI-first code editor
 - [Aider](https://aider.chat/) - AI pair programming in terminal
